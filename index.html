@@ -67,8 +67,8 @@ h1 em,h2 em{font-style:normal;color:var(--orange-d)}
 .prog{position:fixed;top:0;left:0;width:100%;height:3px;background:linear-gradient(90deg,var(--orange),var(--amber));transform-origin:0 50%;transform:scaleX(0);z-index:60}
 .nav{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:16px var(--pad);color:var(--deep);transition:background .35s,padding .35s,box-shadow .35s,color .35s}
 .stuck .nav{background:rgba(10,42,34,.88);color:#fff;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);padding-top:10px;padding-bottom:10px;box-shadow:0 10px 30px rgba(0,0,0,.14)}
-.nav .brand img{width:46px;height:auto;filter:brightness(0) saturate(100%) invert(13%) sepia(24%) saturate(1352%) hue-rotate(116deg) brightness(95%) contrast(96%);transition:width .35s,filter .35s}
-.stuck .nav .brand img{width:38px;filter:none}
+.nav .brand img{width:120px;height:auto;filter:brightness(0) saturate(100%) invert(13%) sepia(24%) saturate(1352%) hue-rotate(116deg) brightness(95%) contrast(96%);transition:width .35s,filter .35s}
+.stuck .nav .brand img{width:72px;filter:none}
 .menu{display:flex;gap:4px;padding:5px;background:rgba(10,42,34,.06);border:1px solid rgba(10,42,34,.1);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-radius:999px;transition:background .35s,border-color .35s}
 .stuck .menu{background:rgba(255,255,255,.14);border-color:transparent}
 .menu a{padding:9px 15px;border-radius:999px;font-size:13px;transition:background .2s}
@@ -752,13 +752,17 @@ img[src$="g-248.webp"],img[src$="g-620.webp"],img[src$="g-82.webp"]{object-posit
 
 /* selo da logo do evento nas fotos dos palestrantes */
 .sp .img:after{content:"";position:absolute;top:12px;right:12px;z-index:1;width:26%;opacity:.75;aspect-ratio:658/260;background:url(assets/img/logo-simposio.svg?v=2) center/contain no-repeat;pointer-events:none}
+
+/* logo grande: menu alinhado ao topo */
+.nav:not(.stuck .nav){align-items:flex-start}
+.nav:not(.stuck .nav) .menu,.nav:not(.stuck .nav) .burger{margin-top:6px}
 </style>
 </head>
 <body>
 <div class="prog" aria-hidden="true"></div>
 
 <nav class="nav" aria-label="Principal">
-  <a class="brand" href="#topo"><img src="assets/img/selo-96.webp" width="96" height="105" alt="Cinthia Melo, Espaço Nutridisciplinar"></a>
+  <a class="brand" href="#topo"><img src="assets/img/selo.webp" width="160" height="175" alt="Cinthia Melo, Espaço Nutridisciplinar"></a>
   <button class="burger" aria-expanded="false" aria-controls="menu">Menu</button>
   <div class="menu" id="menu">
     <a href="#sobre">Sobre</a>
